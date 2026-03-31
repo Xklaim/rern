@@ -1,0 +1,52 @@
+{
+  "name": "rern",
+  "version": "1.0.0",
+  "description": "rern — instant live-reload dev server. Just: rern index.html",
+  "type": "module",
+  "bin": {
+    "rern": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "server.js",
+    "websocket.js",
+    "watcher.js",
+    "utils/ip.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "keywords": [
+    "live-server",
+    "dev-server",
+    "hot-reload",
+    "live-reload",
+    "cli",
+    "static-server",
+    "watch",
+    "html",
+    "rern"
+  ],
+  "author": "xklaim",
+  "license": "MIT",
+  "homepage": "https://github.com/xklaim/rern#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xklaim/rern.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xklaim/rern/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chokidar": "^3.6.0",
+    "commander": "^12.1.0",
+    "mime-types": "^2.1.35",
+    "open": "^10.1.0",
+    "ws": "^8.18.0"
+  }
+}
